@@ -1,1 +1,1 @@
-Web Crawler wiki
+🕷️ Web Crawler wiki 🕷️
